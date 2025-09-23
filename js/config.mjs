@@ -6,13 +6,11 @@ loadRespecWithConfiguration({
   license: "cc-by",
   specStatus: "WV",
   specType: "HR",
-  pubDomain: "dk",
-  shortName: "template",
-  publishDate: "2023-06-21",
-  publishVersion: "0.0.3",
+  pubDomain: "api",
+  shortName: "zgw-api",
 
   // TODO: Verwijder voordat de release plaats vindt
-  latestVersion: "https://github.com/logius-standaarden/respec-template/",
+  latestVersion: "https://github.com/logius-standaarden/zaakgericht-werken-api/",
   prevVersion: [],
 
   editors:
@@ -31,14 +29,7 @@ loadRespecWithConfiguration({
         companyURL: "https://logius.nl",
       }
     ],
-  github: "https://github.com/Logius-standaarden/ReSpec-template",
+  github: "https://github.com/logius-standaarden/zaakgericht-werken-api",
 
-
-  // Create PDF and link to file in header (optional):
-  alternateFormats: [
-    {
-      label: "pdf",
-      uri: "template.pdf",
-    },
-  ],
+  maxTocLevel: 3,
 });
