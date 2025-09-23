@@ -8,6 +8,7 @@ loadRespecWithConfiguration({
   specType: "HR",
   pubDomain: "api",
   shortName: "zgw-api",
+  publishVersion: "0.0.1",
 
   // TODO: Verwijder voordat de release plaats vindt
   latestVersion: "https://github.com/logius-standaarden/zaakgericht-werken-api/",
